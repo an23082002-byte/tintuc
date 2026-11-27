@@ -1,0 +1,33 @@
+{
+  "items_per_topic": 2,
+  "topics": [
+    {
+      "name": "Thời sự",
+      "feeds": [
+        {"source": "VnExpress", "url": "https://vnexpress.net/rss/thoi-su.rss"},
+        {"source": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/thoi-su.rss"}
+      ]
+    },
+    {
+      "name": "Kinh tế",
+      "feeds": [
+        {"source": "VnExpress", "url": "https://vnexpress.net/rss/kinh-doanh.rss"},
+        {"source": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/kinh-doanh.rss"}
+      ]
+    },
+    {
+      "name": "Pháp luật",
+      "feeds": [
+        {"source": "VnExpress", "url": "https://vnexpress.net/rss/phap-luat.rss"},
+        {"source": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/phap-luat.rss"}
+      ]
+    },
+    {
+      "name": "Thế giới",
+      "feeds": [
+        {"source": "VnExpress", "url": "https://vnexpress.net/rss/the-gioi.rss"},
+        {"source": "Tuổi Trẻ", "url": "https://tuoitre.vn/rss/the-gioi.rss"}
+      ]
+    }
+  ]
+}
